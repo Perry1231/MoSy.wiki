@@ -13,3 +13,4 @@
 1. [[System Architecture]] — Deep dive into the 112-to-8 tensor pipeline.
 2. [[Getting Started]] — Environment setup and model conversion guide.
 3. [[Telemetry Mapping]] — BNO055 sensor fusion and observation vector layout.
+4. [[Specification]] — Orchestrates the system pipeline and enforces a strict.
